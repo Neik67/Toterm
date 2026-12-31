@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "totemonly",
+  "version": "${version}",
+  "name": "Totem Only Offhand",
+  "description": "Nur Totems dürfen in die Offhand.",
+  "environment": "client",
+  "entrypoints": { "client": ["de.totemonly.TotemOnly"] },
+  "mixins": ["totemonly.mixins.json"],
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}

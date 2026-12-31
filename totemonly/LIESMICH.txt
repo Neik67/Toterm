@@ -1,0 +1,7 @@
+Bauen:
+1. JDK 25 installieren.
+2. In diesem Ordner: Windows  .\gradlew.bat build   |  Mac/Linux  ./gradlew build
+3. build/libs/totemonly-1.0.0.jar (nicht die "-sources") in den mods-Ordner legen.
+
+Braucht: Minecraft 26.3, Fabric Loader 0.20.1+, Fabric API.
+Tasten: O = Menü, K = An/Aus. Im Menü änderbar (ESC beim Belegen = Taste entfernen).
