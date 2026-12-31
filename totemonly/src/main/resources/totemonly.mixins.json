@@ -1,7 +1,0 @@
-{
-  "required": true,
-  "package": "de.totemonly.mixin",
-  "compatibilityLevel": "JAVA_25",
-  "client": ["ConnectionMixin", "GameModeMixin"],
-  "injectors": { "defaultRequire": 1 }
-}
